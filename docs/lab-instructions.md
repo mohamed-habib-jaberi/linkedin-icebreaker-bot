@@ -34,46 +34,6 @@ The LinkedIn Icebreaker Bot is an AI-powered tool that generates personalized co
 
 Available as both a command-line tool and web interface, the bot helps you make meaningful professional connections by replacing generic small talk with relevant, personalized conversation starters based on someone's actual experience and achievements.
 
-## Tips for the best experience - please read!
-
-Keep the following tips handy and refer to them at any point of confusion throughout the tutorial. Do not worry if they seem irrelevant now. We will go through everything step by step later.
-
--   At any point throughout the project, if you are lost, click on **Table of Contents** icon on the top left of the page and navigate to your desired content.
-
-![toc](https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/FVLmIH86QmMG1Oju7QzX7Q/toc.png)
-
--   Whenever you make changes to a file, be sure to save your work. Cloud IDE automatically saves any changes you make to your files immediately. You can also save from the toolbar.
-
--   At the end of each section, you will be given the fully updated script for that part. The last page has a command that downloads the complete project, so you can compare it with your own code.
-
--   For running the application always ensure `app.py` is running in the background before opening the Web Application.
-
--   You run a code block by clicking on the `>_` button on bottom right.
-
-```bash
-cd /home/project/icebreaker && source venv/bin/activate
-python app.py
-
-```
-
--   Always ensure that your current directory is `/home/project/icebreaker`. If you are not in the `icebreaker` folder, certain code files may fail to run. Use the `cd` command to navigate to the correct location.
-
--   Run only `main.py`, `app.py` and `test_config.py`, from `/home/project/icebreaker`. The files in `modules` are imported by them. Running one of those files directly, for example `python modules/data_extraction.py`, fails with `ModuleNotFoundError: No module named 'config'`.
-
--   Make sure you are accessing the application through port `5000`. Clicking on the purple Web Application button will run the app through port 5000 automatically.
-
-In Skills Network, open **Launch Application**, enter port **5000**, and select **Your Application**.
-
--   If the application tab shows `Error occurred while trying to proxy: http://...:8888/`, nothing is answering on port 5000. The `8888` in the message belongs to the lab environment, not to your app. Check the terminal: `app.py` must still be running and must have printed `Running on local URL: http://0.0.0.0:5000`. The starter `app.py` runs on port 7860 until you finish Part 8. Then `refresh` the app by clicking on the small refresh icon. In case of other errors related to the server, simply refresh the page as well.
-
-![refresh](https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/f3kIEAkX-GfgV608-xb5iw/refresh.png)
-
--   To stop execution of `app.py` in addition to closing the application tab, hit `Ctrl+C` in terminal.
-
--   If you encounter an error running the application or after you entered your desired keyword, try refreshing the app using the button on the top of the application's page. You can try inputting a different query too.
-
--   Typically, using the models provided by Watsonx.ai would require Watsonx credentials, including an API key and a project ID. However, in this lab, these credentials are not needed.
-
 ## Setting up your development environment
 
 Before we dive into development, let's set up your project environment in the Cloud IDE. This environment is based on Ubuntu 22.04 and provides all the tools you need to build your AI-driven Gradio application.
@@ -2394,8 +2354,6 @@ python app.py
 
 Since the web application is hosted locally on port 5000, open the application using the lab launcher.
 
-In Skills Network, open **Launch Application**, enter port **5000**, and select **Your Application**.
-
 Once you launch your application. A window opens and you should be able to see the application view similar to the following example:
 
 ![Alt text](https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/s2i_xrCPtoc1rZXSpQyELQ/icebreaker-landing-page.png)
@@ -2423,8 +2381,6 @@ python app.py
 ```
 
 Stop your own `app.py` first (`Ctrl+C`), because both use port 5000. Then open the app:
-
-In Skills Network, open **Launch Application**, enter port **5000**, and select **Your Application**.
 
 ## Conclusion
 
