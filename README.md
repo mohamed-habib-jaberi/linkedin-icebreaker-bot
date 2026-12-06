@@ -8,6 +8,12 @@ The bot loads the course's mock LinkedIn JSON, splits it into nodes, embeds them
 
 **Use Mock Data for this lab.** The PDF states that Proxycurl is discontinued. A profile URL alone does not fetch that person's profile; mock mode always loads the predefined course fixture. Mock profile data avoids the profile API, but embedding and generation still call Watsonx remotely.
 
+## Chatbot interface
+
+The Gradio interface provides profile inputs, the mock-data option, model selection, and an Initial Facts panel. The Chat tab is used to ask questions after processing the profile.
+
+![LinkedIn Icebreaker Bot — Gradio interface](docs/images/chatbot-interface.png)
+
 ## Project structure
 
 ```text
