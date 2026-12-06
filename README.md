@@ -452,7 +452,7 @@ Gradio builds the UI, `uuid` creates session IDs, and the project modules provid
 python app.py
 ```
 
-The server listens on `0.0.0.0:5000`. In Skills Network, open **Launch Application**, enter **5000**, and select **Your Application**. On a local computer, use http://127.0.0.1:5000. Keep the terminal running and stop the server with Control + C.
+The server listens on `0.0.0.0:5000`. On a local computer, use http://127.0.0.1:5000. Keep the terminal running and stop the server with Control + C.
 
 ## Explanatory notebook
 
